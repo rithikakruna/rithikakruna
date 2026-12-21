@@ -1,6 +1,6 @@
 # Hi there 👋
 
-**MSc Artificial Intelligence** · AI/ML · UI/UX Designer
+**MSc Artificial Intelligence** · AI/ML · Python · UI/UX Designer
 
 I build machine-learning systems and design clean, usable interfaces: secure cloud data auditing, classification models and multi-tenant web applications.
 
