@@ -1,15 +1,15 @@
 # Hi there 👋
 
-**MSc Artificial Intelligence** · Python Developer · AI/ML · UI/UX Designer
+**MSc Artificial Intelligence** · AI/ML · UI/UX Designer
 
-I build practical software and machine-learning systems: secure cloud data auditing, classification models and multi-tenant web applications, and I design the interfaces they run on.
+I build machine-learning systems and design clean, usable interfaces: secure cloud data auditing, classification models and multi-tenant web applications.
 
 ## Interests
 
 - Applied machine learning and neural networks
 - Text and URL classification for cybersecurity
 - Data security and integrity verification
-- UI/UX design and web applications
+- UI/UX design for web applications and SaaS products
 
 ## Featured projects
 
@@ -23,12 +23,13 @@ I build practical software and machine-learning systems: secure cloud data audit
 
 *Repositories for the last three are being added.*
 
-## Technical skills
+## Skills
 
+**AI / ML:** Machine learning, neural networks, text classification
 **Languages:** Python, TypeScript, JavaScript, SQL
-**AI / ML:** Neural networks, text classification, feature engineering
 **Design:** UI/UX design
-**Web and data:** FastAPI, Next.js, NestJS, Tailwind CSS, PostgreSQL, SQLite
+**Web:** Next.js, React, NestJS, FastAPI, Tailwind CSS
+**Data:** PostgreSQL, SQLite
 **Security:** AES-256-GCM, SHA-256, Merkle trees, role-based access
 **Tools:** Git, GitHub, Vitest
 
