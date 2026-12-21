@@ -16,12 +16,12 @@ I build machine-learning systems and design clean, usable interfaces: secure clo
 | Project | Summary | Technologies |
 |---|---|---|
 | [Cloud Data Security – Merkle Auditing](https://github.com/rithikakruna/merkle-cloud-data-auditing) | Block-level integrity auditing of encrypted cloud data using a binary Merkle tree, with PASS/FAIL verification and tamper simulation | Python, FastAPI, SQLite, AES-256-GCM, SHA-256 |
+| [Parthenium Leaf Recognition](https://github.com/rithikakruna/parthenium-leaf-recognition) | Leaf recognition using a hybrid BP and RBF neural network with SIFT features; reported accuracy 96.2% | Neural networks, SIFT, MATLAB |
+| [Learning OS](https://github.com/rithikakruna/learning-os) | Multi-tenant college and institute management SaaS (MVP stage) | NestJS, Next.js, PostgreSQL, TypeScript |
 | [DOJO DESK](https://github.com/rithikakruna/dojo-desk) | Karate academy management web app: students, attendance, belts, monthly fees, receipts, reminders and reports | Next.js, TypeScript, PostgreSQL, Tailwind CSS, Vitest |
 | AI-Based Phishing Website Detection | Phishing website classification using character-level TF-IDF, Chi-Square feature selection and four classifiers (Logistic Regression, Random Forest, Linear SVC, Naive Bayes) | Python, machine learning |
-| Parthenium Leaf Recognition | Leaf recognition using hybrid BP and RBF neural networks | Neural networks |
-| Learning OS | Multi-tenant college and institute management SaaS (MVP stage) | NestJS, Next.js, PostgreSQL, TypeScript |
 
-*Repositories for the last three are being added.*
+*The phishing detection repository is being added.*
 
 ## Skills
 
