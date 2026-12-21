@@ -19,9 +19,7 @@ I build machine-learning systems and design clean, usable interfaces: secure clo
 | [Parthenium Leaf Recognition](https://github.com/rithikakruna/parthenium-leaf-recognition) | Leaf recognition using a hybrid BP and RBF neural network with SIFT features; reported accuracy 96.2% | Neural networks, SIFT, MATLAB |
 | [Learning OS](https://github.com/rithikakruna/learning-os) | Multi-tenant college and institute management SaaS (MVP stage) | NestJS, Next.js, PostgreSQL, TypeScript |
 | [DOJO DESK](https://github.com/rithikakruna/dojo-desk) | Karate academy management web app: students, attendance, belts, monthly fees, receipts, reminders and reports | Next.js, TypeScript, PostgreSQL, Tailwind CSS, Vitest |
-| AI-Based Phishing Website Detection | Phishing website classification using character-level TF-IDF, Chi-Square feature selection and four classifiers (Logistic Regression, Random Forest, Linear SVC, Naive Bayes) | Python, machine learning |
-
-*The phishing detection repository is being added.*
+| [AI-Based Phishing Website Detection](https://github.com/rithikakruna/ai-phishing-website-detection) | Phishing website classification using character-level TF-IDF, Chi-Square feature selection and four classifiers (Logistic Regression, Random Forest, Linear SVC, Naive Bayes) | Python, machine learning |
 
 ## Skills
 
