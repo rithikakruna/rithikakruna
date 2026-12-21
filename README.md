@@ -1,15 +1,15 @@
 # Hi there 👋
 
-**MSc Artificial Intelligence** · AI/ML and full-stack developer
+**MSc Artificial Intelligence** · Python Developer · AI/ML · UI/UX Designer
 
-I build practical software and machine-learning systems: secure cloud data auditing, classification models and multi-tenant web applications.
+I build practical software and machine-learning systems: secure cloud data auditing, classification models and multi-tenant web applications, and I design the interfaces they run on.
 
 ## Interests
 
 - Applied machine learning and neural networks
 - Text and URL classification for cybersecurity
 - Data security and integrity verification
-- Web applications and SaaS products
+- UI/UX design and web applications
 
 ## Featured projects
 
@@ -26,8 +26,9 @@ I build practical software and machine-learning systems: secure cloud data audit
 ## Technical skills
 
 **Languages:** Python, TypeScript, JavaScript, SQL
-**Web:** Next.js, React, NestJS, FastAPI, Tailwind CSS
-**Data and ML:** PostgreSQL, SQLite, neural networks, text classification
+**AI / ML:** Neural networks, text classification, feature engineering
+**Design:** UI/UX design
+**Web and data:** FastAPI, Next.js, NestJS, Tailwind CSS, PostgreSQL, SQLite
 **Security:** AES-256-GCM, SHA-256, Merkle trees, role-based access
 **Tools:** Git, GitHub, Vitest
 
